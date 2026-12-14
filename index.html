@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr" data-mode="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1">
+<title>Projet 01, assistant personnel</title>
+<meta name="claude:search" content="Prototype iPhone installable d'un assistant personnel de santé, sport, sommeil et organisation, avec données fictives de bracelet et d'Apple Santé. On consulte sa récupération, son sommeil, ses séances de football, son agenda et son historique, on discute avec un assistant, on simule des notifications et on gère son profil et ses comptes associés. Interface sombre noire et anthracite à accents orange, anneaux et graphiques animés, façon application de suivi de forme haut de gamme.">
+<meta name="description" content="Studio Lumen · Projet 01 : assistant personnel de santé, sport, sommeil et organisation.">
+<!-- PWA / iPhone -->
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#050506">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Projet 01">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+<meta name="format-detection" content="telephone=no">
+<!-- Polices -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+<div id="device">
+ <div class="sbar" aria-hidden="true"><span id="clock">9:41</span><i></i><span>5G ▮</span></div>
+ <div id="app"><p style="padding:80px 24px;color:#9b988f">Chargement de Projet 01…</p></div>
+</div>
+<p class="hint">Projet 01 · Studio Lumen v0.2. Données fictives. Sur iPhone : ouvrez ce lien dans Safari, puis Partager → « Sur l'écran d'accueil ».</p>
+<script src="./js/config.js"></script>
+<script src="./js/backend.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
